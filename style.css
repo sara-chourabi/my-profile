@@ -1,0 +1,69 @@
+body{
+	background-color: white;
+	color: white;
+	font-family: lora;
+	text-align: center;
+}
+h1{
+	color: #472D09;
+	font-family: lora;
+	text-align: center;
+}
+h2{
+	color: #614113;
+}
+.img{
+	height: 400px;
+	width: 350px;
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	border-radius: 50%;
+
+}
+a {
+	color: white;
+	transition: color 0.3s ease;
+	text-decoration: underline;
+}
+a:hover{
+	color: blueviolet;
+}
+
+.container{
+	width: 700px;
+	margin: 40px auto;
+	text-align: center;
+
+}
+@media (max-width: 500px) {
+  /* For a screen < 540px, this CSS will be read */
+  .container {
+    width: 400px;
+  }
+}
+.card-white{
+	background-color: #B88949;
+	padding: 40px;
+	box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+	border-radius: 4px;
+	margin: 20px 0px;
+}
+.btn-blue{
+	background-color:#614113 ;
+	color: white;
+	padding: 15px 20px;
+	border-radius:4px ;
+}
+.list{
+	list-style: none;
+	padding-left: 0px;
+}
+.list li{
+	display: inline;
+	padding: 10px;
+}
+#intro p{
+	margin-bottom: 20px;
+
+}
